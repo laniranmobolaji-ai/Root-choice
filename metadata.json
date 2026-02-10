@@ -1,0 +1,7 @@
+{
+  "name": "Root Choice Plumbing",
+  "description": "Professional 24/7 plumbing services website featuring online booking, emergency contacts, and service details.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
